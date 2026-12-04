@@ -1,0 +1,6 @@
+hello my name is vaibhav ghodake
+i am from ahilyanagar
+Hello World
+Welcome to Python
+I am learning file handling
+Python is interesting

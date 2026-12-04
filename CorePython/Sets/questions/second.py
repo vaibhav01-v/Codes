@@ -1,2 +1,8 @@
-s={20,20,40,30,10,40,30,50,20,2030,40}
-print(s)
+count=0
+for i in range(0,10):
+    print("Hello world")
+    count+=1
+    if count==7:
+        # continue
+        break
+    print(count)
