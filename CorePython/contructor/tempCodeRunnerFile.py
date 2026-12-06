@@ -1,0 +1,1 @@
+calculatror.square(20)
